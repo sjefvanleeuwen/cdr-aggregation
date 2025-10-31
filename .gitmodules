@@ -1,6 +1,6 @@
 [submodule "SimSharp"]
 	path = SimSharp
-	url = https://github.com/heal-research/SimSharp.git
+	url = https://github.com/sjefvanleeuwen/SimSharp.git
 [submodule "aggregation"]
 	path = aggregation
 	url = https://github.com/sjefvanleeuwen/aggregation.git
