@@ -1,0 +1,64 @@
+{
+
+  "cdr_id": "example-cdr-id",
+
+  "charge_periods": [
+
+    {
+
+      "end": "2022-11-13T17:34:35.123Z",
+
+      "start": "2022-11-13T17:24:35.123Z",
+
+      "volumes": [
+
+        {
+
+          "dimension": "energy",
+
+          "volume": "44.45367"
+
+        }
+
+      ]
+
+    }
+
+  ],
+
+  "connector_id": "XYZ-789",
+
+  "cpo_id": "DETDR",
+
+  "currency_code": "EUR",
+
+  "end_datetime": "2022-11-13T17:34:35.123Z",
+
+  "evse_id": "NL*TDR*E1234567*890",
+
+  "evse_uid": "QRS-456",
+
+  "location_id": "ABC-123",
+
+  "msp_id": "NLTDR",
+
+  "original_chargesession": {},
+
+  "start_datetime": "2022-11-13T15:34:35.123Z",
+
+  "tariff_code": "FREE-2023",
+
+  "token_auth_id": "NL-TDR-C11675427-9",
+
+  "total_connected_seconds": 1234,
+
+  "total_energy_kwh": "44.45367",
+
+  "total_idle_seconds": 123,
+
+  "total_reimbursement_amount_excl_vat": "123.453",
+
+  "total_roaming_amount_excl_vat": "123.453"
+
+}
+ 
